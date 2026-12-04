@@ -121,6 +121,41 @@ A: Services are bundled into a fixed monthly fee with no billing surprises, deli
 **Q: Does the firm work with new businesses?**
 A: Yes. Business Foundation Services and Entity Type Analysis are built specifically for new business owners, covering entity selection, accounting system setup, and the financial groundwork that matters most in a company's first year.
 
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
+
+### David L. Lattimore, CPA
+photo: david-lattimore_uut6dx.webp
+Managing Partner, CPA
+
+### Erik Angelle, CPA
+photo: erik-angelle_jn0oln.webp
+Senior Partner, CPA
+
+### Susan Worsham
+photo: susan-worsham_rucpuz.webp
+Office Administrator
+
+### Carise Mills
+photo: carise-mills_s3azxn.webp
+Professional Staff
+
+### Belinda Bourgeois
+photo: belinda-bourgeois_yfmz6l.webp
+Professional Staff
+
+### Orgesa Vokshi
+photo: orgesa-vokshi_s4u2kx.webp
+Professional Staff
+
+### Angela Jennings
+photo: angela-jennings_rfxgxw.webp
+Administrative Assistant
+
+### Nichole Mott
+photo: nichole-mott-avatar.svg
+Professional Staff
+
 <!-- block: cta-banner | variant: image-bg | image: southeast-texas-business-handshake.jpg | alt: "Accountant shaking hands with a Southeast Texas small business owner" | query: "accountant handshake small business owner" -->
 ## Ready to put 70 years of expertise to work for your business
 
