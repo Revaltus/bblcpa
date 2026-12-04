@@ -152,10 +152,6 @@ Professional Staff
 photo: angela-jennings_rfxgxw.webp
 Administrative Assistant
 
-### Nichole Mott
-photo: nichole-mott-avatar.svg
-Professional Staff
-
 <!-- block: cta-banner | variant: image-bg | image: southeast-texas-business-handshake.jpg | alt: "Accountant shaking hands with a Southeast Texas small business owner" | query: "accountant handshake small business owner" -->
 ## Ready to put 70 years of expertise to work for your business
 
