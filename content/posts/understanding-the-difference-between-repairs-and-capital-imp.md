@@ -18,6 +18,9 @@ schema_markup: "Article"
 answer_block: "A repair keeps property in working condition and is generally deducted in the year you pay for it. A capital improvement betters, adapts, or restores property, so it is generally capitalized and depreciated, though safe harbors, Section 179, and bonus depreciation may speed up the deduction. Business owners can start by identifying the unit of property, checking whether a safe harbor applies, and documenting the decision. Confirm your facts with a tax professional."
 faq_block: [{"question":"Is a roof replacement a repair or a capital improvement?","answer":"A full roof replacement is generally a capital improvement, because it replaces a substantial structural part of the building. A patch to fix a leak is usually a repair. If the replacement must be capitalized, Section 179 may allow an election to deduct it in the year it is placed in service, subject to IRS limits."},{"question":"What is the de minimis safe harbor election?","answer":"It lets eligible businesses deduct lower-cost items up to a per-item or per-invoice limit set by the IRS, which depends on whether the business has an audited financial statement. You make it each year with a statement on a timely filed original return. It applies to all qualifying items that year."},{"question":"What is the unit of property?","answer":"The unit of property is the item you evaluate when deciding between repair and improvement. A building structure is one unit, while major systems such as HVAC, plumbing, and electrical are generally separate units. Equipment parts that work together are usually treated as one unit. Identifying it first shapes the rest of the analysis."},{"question":"Can I deduct HVAC repairs in the year I pay for them?","answer":"Often yes, for minor parts and routine service, since the work keeps the system running without replacing a major component. Replacing the entire unit is generally capitalized. A large part such as a compressor is a gray area that depends on its share of the system, so a tax professional can help review it."},{"question":"What is the difference between Section 179 and bonus depreciation?","answer":"Section 179 is an election to expense qualifying property in the year it is placed in service, subject to dollar limits and a business income limit. Bonus depreciation generally applies automatically unless you elect out and can create a loss. Recent legislation changed these provisions, so review current IRS guidance."},{"question":"What if a purchase was classified differently in a prior year?","answer":"A treatment repeated over several years is generally an accounting method matter, typically addressed with Form 3115 rather than by amending each return. Classification calls often involve judgment, and a tax professional can review the facts and explain whether a change is appropriate and what the effect may be."}]
 ---
+
+*By Brammer, Begnaud & Lattimore, CPAs — Accounting, tax and advisory firm in Port Arthur, serving clients in Jefferson County and throughout Southeast Texas.*
+
 Imagine a business owner receives two invoices for the same building: one for a small fix to a leaking roof, and another months later for a full roof replacement. Both are spending on property, but the tax treatment can differ. A small fix is generally deducted in the year it is paid. A replacement is generally treated as a capital improvement and recovered over time through depreciation, unless an election or special provision speeds things up.
 
 That is the heart of the repairs vs capital improvements question, and it applies to nearly every business with space, equipment, or vehicles. The rules come from the IRS tangible property regulations. What follows is general education, not advice for your specific facts, so please confirm your situation with a qualified tax professional.
@@ -33,8 +36,6 @@ The difference is mostly about timing, and timing affects cash flow. The line ca
 Before asking whether something is a repair, it helps to decide what is being repaired. The regulations call this the unit of property, and the answer can change the outcome.
 
 For a building, the structure is one unit, but its major systems are generally treated as separate units, such as HVAC, plumbing, electrical, fire protection, security, and gas distribution. So replacing part of an HVAC system is judged against that system, not the whole building. For equipment, components that are physically or functionally interdependent generally travel together, while a separate item that simply connects to it may be its own unit.
-
-
 
 ## The three tests that can turn a repair into an improvement
 
@@ -57,8 +58,6 @@ Restoration is where most gray areas live. Spending generally must be capitalize
 - Returns property to working order after it has deteriorated to a state of disrepair, such as getting an unusable system running again.
 - Repairs damage from a casualty loss, when you have claimed a deduction or basis adjustment for that loss.
 
-
-
 ## Safe harbors that simplify everyday purchases
 
 The regulations include safe harbors that can let you skip the three tests for certain spending. Each has its own eligibility rules and dollar limits, which the IRS sets and can update, so confirm the current requirements before relying on one.
@@ -71,8 +70,6 @@ The regulations include safe harbors that can let you skip the three tests for c
 
 These illustrations are not drawn from any real situation, and actual treatment depends on the facts.
 
-![Technician servicing a rooftop HVAC unit on a commercial building](/content-assets/rooftop-hvac-unit-maintenance.jpg)
-
 | Hypothetical purchase | Likely treatment | Why |
 |---|---|---|
 | Patching a roof leak | Generally a repair | Fixes a problem without replacing a substantial part of the structure |
@@ -81,10 +78,6 @@ These illustrations are not drawn from any real situation, and actual treatment 
 | Replacing an entire rooftop HVAC unit | Generally capitalized | Replaces the whole system or a major portion of it |
 | Replacing a compressor | Gray area | May be a major component, depending on its share of the unit and its function |
 | Converting storage into a new work area | Generally capitalized | Adaptation to a new use; may be qualified improvement property |
-
-
-
-
 
 ## Section 179 and bonus depreciation when something must be capitalized
 
