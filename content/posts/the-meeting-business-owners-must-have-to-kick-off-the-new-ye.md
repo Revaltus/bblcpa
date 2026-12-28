@@ -116,24 +116,6 @@ Then schedule the next check-in before you leave the room. A 30-minute review ea
 
 This is where a CPA can be a valuable partner. Having someone bring the tax considerations, ask thoughtful questions, and follow up on the list is a big part of what our [business management services](/services/business-management-services) provide: CFO-level oversight, covering budgeting, cash flow, and industry KPIs, at a fraction of what a full-time finance hire costs, alongside fixed monthly fees and year-round tax support.
 
-## Common Questions
-
-**Who should attend a year-end business owner meeting?**
-
-Every owner or partner with a vote on money decisions, plus the practice manager if one runs day-to-day finances. Your CPA should join as well. Keeping the group small, usually three to five people, helps the meeting finish in about 90 minutes.
-
-**How is an annual planning meeting different from a tax appointment?**
-
-A tax appointment looks backward and files a return. A planning meeting looks forward and shapes what the next return will say. Pay, distributions, purchases, and retirement contributions are all decided before the year runs out, and this meeting is where they get decided.
-
-**How much should a physician owner pay themselves?**
-
-It depends on your entity, specialty, and hours. For an S corporation, the salary should reflect what a comparable physician would earn for your clinical work, with the remainder taken as distributions. Your CPA should document how that number was reached, because that record is what holds up if the IRS asks.
-
-**What if my books are not current by January?**
-
-Hold a short cleanup session first. Reconcile bank, credit card, and QuickBooks accounts, then schedule the planning meeting for the following week. A meeting on messy numbers produces messy decisions, and it is better to delay a few days than to plan on bad data.
-
 ## Book your January meeting
 
 If you would rather arrive at this meeting with the numbers prepared and a CPA who has run it before, [contact our Port Arthur team](/contact). Our team can bring the reports, tax projections, and a draft action list, all under one fixed monthly fee with no billing surprises.
