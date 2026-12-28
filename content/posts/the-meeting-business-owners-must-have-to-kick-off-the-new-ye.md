@@ -1,11 +1,11 @@
 ---
 title: "The Year-End Business Owner Meeting: A January Agenda, Numbers Checklist, and Action List"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
-date: 2026-12-28
+date: 2027-01-01
 content_type: blog
 author: "David L. Lattimore"
 excerpt: "One 90-minute meeting can settle owner pay, distributions, and this year's targets before busy season starts. Here is the agenda, the numbers to bring, and the action list to leave with."
-image: physician-practice-owners-planning-meeting.jpg
+image: bbl-january-business-meeting.png
 image_alt: "Business owners reviewing financial reports together at a conference table"
 tags: ["Business planning", "Owner compensation", "Year-end"]
 categories: [c-91afb9, c-042deb]
@@ -33,8 +33,6 @@ If your December books are still being wrapped up, finish that first. A meeting 
 ## Bring these numbers to the table
 
 A planning meeting works best with numbers on the table. Ask your bookkeeper or CPA to pull the following before you sit down. For our clients, these reports are available through our secure online platform under one fixed monthly fee, so there is no waiting on a quote.
-
-![Accountant going over printed financial reports with a client before a planning meeting](/content-assets/accountant-reviewing-practice-financial-reports.jpg)
 
 | Item | Why it matters |
 |---|---|
