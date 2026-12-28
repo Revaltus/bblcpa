@@ -16,6 +16,7 @@ secondary_keywords: ["owner compensation and distributions", "business partner a
 canonical_url: https://www.bblcpa.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "FAQPage"
 answer_block: "A year-end business owner meeting is a single 90-minute session, held in early January, where owners review last year's results, set measurable targets, talk through owner pay and distributions, and leave with a written action list. Helpful items to bring include a profit and loss comparison, receivables aging, overhead and payroll summaries, and estimated tax payments, with the January 15 estimated tax due date in mind."
+faq_block: [{"question":"Who should attend a year-end business owner meeting?","answer":"Every owner or partner with a vote on money decisions, plus the person who runs day-to-day finances if that is someone different. Your CPA is a helpful addition as well. Keeping the group small, usually three to five people, helps the meeting finish in about 90 minutes."},{"question":"How is an annual planning meeting different from a tax appointment?","answer":"A tax appointment looks back and prepares a return. A planning meeting looks forward and shapes what the next return will say. Owner pay, distributions, purchases, and retirement contributions are often decided before the year runs out, and this meeting is a natural place to discuss them."},{"question":"What should we bring to the meeting?","answer":"Bring a year-end profit and loss compared with last year, a receivables aging report, overhead and payroll summaries, owner pay and distributions to date, estimated tax payments made, and a list of planned equipment purchases. Our clients can pull these reports from our secure online platform."},{"question":"Why hold the meeting in early January?","answer":"Early January lines up with the January 15 federal estimated tax due date for individuals and the January 31 deadline for Forms W-2 and 1099-NEC. When a deadline falls on a weekend or holiday, it moves to the next business day. Confirm current dates on IRS.gov."},{"question":"How should S corporation owners think about salary and distributions?","answer":"The IRS expects shareholder-employees who provide services to an S corporation to receive reasonable compensation through payroll before taking distributions. What is reasonable depends on your facts, so talk with your CPA about how to document the basis for your figure."},{"question":"What if my books are not current by January?","answer":"Hold a short cleanup session first. Reconcile bank, credit card, and QuickBooks accounts, then schedule the planning meeting for the following week. A short delay is worth it, because planning goes better when the numbers are complete."},{"question":"How does our firm support the planning process?","answer":"Our team can prepare the reports, tax projections, and a draft action list, then follow up on the assignments. Our business management services provide CFO-level oversight at a fraction of the cost of a full-time hire, with fixed monthly fees and year-round tax support."}]
 ---
 Many owners make their biggest money decisions in short fragments between other tasks. How much to take as pay, whether to buy new equipment, when to bring in a partner: these choices deserve a dedicated spot on the calendar. January is a friendly time to schedule it, because the calendar is still open. Once tax season and the spring schedule fill in, planning can slide to "sometime after April."
 
@@ -138,3 +139,27 @@ Hold a short cleanup session first. Reconcile bank, credit card, and QuickBooks 
 If you would rather arrive at this meeting with the numbers prepared and a CPA who has run it before, [contact our Port Arthur team](/contact). Our team can bring the reports, tax projections, and a draft action list, all under one fixed monthly fee with no billing surprises.
 
 *This article is general information, not tax or legal advice. Please consult a qualified professional about your specific situation.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Who should attend a year-end business owner meeting?**
+A: Every owner or partner with a vote on money decisions, plus the person who runs day-to-day finances if that is someone different. Your CPA is a helpful addition as well. Keeping the group small, usually three to five people, helps the meeting finish in about 90 minutes.
+
+**Q: How is an annual planning meeting different from a tax appointment?**
+A: A tax appointment looks back and prepares a return. A planning meeting looks forward and shapes what the next return will say. Owner pay, distributions, purchases, and retirement contributions are often decided before the year runs out, and this meeting is a natural place to discuss them.
+
+**Q: What should we bring to the meeting?**
+A: Bring a year-end profit and loss compared with last year, a receivables aging report, overhead and payroll summaries, owner pay and distributions to date, estimated tax payments made, and a list of planned equipment purchases. Our clients can pull these reports from our secure online platform.
+
+**Q: Why hold the meeting in early January?**
+A: Early January lines up with the January 15 federal estimated tax due date for individuals and the January 31 deadline for Forms W-2 and 1099-NEC. When a deadline falls on a weekend or holiday, it moves to the next business day. Confirm current dates on IRS.gov.
+
+**Q: How should S corporation owners think about salary and distributions?**
+A: The IRS expects shareholder-employees who provide services to an S corporation to receive reasonable compensation through payroll before taking distributions. What is reasonable depends on your facts, so talk with your CPA about how to document the basis for your figure.
+
+**Q: What if my books are not current by January?**
+A: Hold a short cleanup session first. Reconcile bank, credit card, and QuickBooks accounts, then schedule the planning meeting for the following week. A short delay is worth it, because planning goes better when the numbers are complete.
+
+**Q: How does our firm support the planning process?**
+A: Our team can prepare the reports, tax projections, and a draft action list, then follow up on the assignments. Our business management services provide CFO-level oversight at a fraction of the cost of a full-time hire, with fixed monthly fees and year-round tax support.
