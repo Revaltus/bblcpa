@@ -16,6 +16,7 @@ secondary_keywords: ["capitalize vs expense", "tangible property regulations", "
 canonical_url: https://www.bblcpa.com/resources/understanding-the-difference-between-repairs-and-capital-imp
 schema_markup: "Article"
 answer_block: "A repair keeps property in working condition and is generally deducted in the year you pay for it. A capital improvement betters, adapts, or restores property, so it is generally capitalized and depreciated, though safe harbors, Section 179, and bonus depreciation may speed up the deduction. Business owners can start by identifying the unit of property, checking whether a safe harbor applies, and documenting the decision. Confirm your facts with a tax professional."
+faq_block: [{"question":"Is a roof replacement a repair or a capital improvement?","answer":"A full roof replacement is generally a capital improvement, because it replaces a substantial structural part of the building. A patch to fix a leak is usually a repair. If the replacement must be capitalized, Section 179 may allow an election to deduct it in the year it is placed in service, subject to IRS limits."},{"question":"What is the de minimis safe harbor election?","answer":"It lets eligible businesses deduct lower-cost items up to a per-item or per-invoice limit set by the IRS, which depends on whether the business has an audited financial statement. You make it each year with a statement on a timely filed original return. It applies to all qualifying items that year."},{"question":"What is the unit of property?","answer":"The unit of property is the item you evaluate when deciding between repair and improvement. A building structure is one unit, while major systems such as HVAC, plumbing, and electrical are generally separate units. Equipment parts that work together are usually treated as one unit. Identifying it first shapes the rest of the analysis."},{"question":"Can I deduct HVAC repairs in the year I pay for them?","answer":"Often yes, for minor parts and routine service, since the work keeps the system running without replacing a major component. Replacing the entire unit is generally capitalized. A large part such as a compressor is a gray area that depends on its share of the system, so review it before booking."},{"question":"What is the difference between Section 179 and bonus depreciation?","answer":"Section 179 is an election to expense qualifying property in the year it is placed in service, subject to dollar limits and a business income limit. Bonus depreciation generally applies automatically unless you elect out and can create a loss. Limits and percentages have changed recently, so review current IRS guidance."},{"question":"What if a purchase was classified differently in a prior year?","answer":"A treatment repeated over several years is generally an accounting method matter, typically corrected with Form 3115 rather than by amending each return. A tax professional can review the facts and explain whether a change is appropriate and what the effect may be."}]
 ---
 Imagine a business owner receives two invoices for the same building: one for a small fix to a leaking roof, and another months later for a full roof replacement. Both are spending on property, but the tax treatment can differ. A small fix is generally deducted in the year it is paid. A replacement is generally treated as a capital improvement and recovered over time through depreciation, unless an election or special provision speeds things up.
 
@@ -143,3 +144,24 @@ Usually yes, for minor parts and routine service, since the work keeps the syste
 A wrong treatment repeated over multiple years is usually an accounting method issue, corrected on Form 3115 rather than by amending each return. Fixing it voluntarily is generally smoother than having an examiner find it. A CPA can calculate whether the correction produces a catch-up deduction or additional tax.
 
 If you are planning a building project, a major repair, or an equipment purchase, the best time to talk is before you commit. [Schedule a purchase-planning conversation](/contact) with our team and we will walk through how the rules may apply to your plans.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is a roof replacement a repair or a capital improvement?**
+A: A full roof replacement is generally a capital improvement, because it replaces a substantial structural part of the building. A patch to fix a leak is usually a repair. If the replacement must be capitalized, Section 179 may allow an election to deduct it in the year it is placed in service, subject to IRS limits.
+
+**Q: What is the de minimis safe harbor election?**
+A: It lets eligible businesses deduct lower-cost items up to a per-item or per-invoice limit set by the IRS, which depends on whether the business has an audited financial statement. You make it each year with a statement on a timely filed original return. It applies to all qualifying items that year.
+
+**Q: What is the unit of property?**
+A: The unit of property is the item you evaluate when deciding between repair and improvement. A building structure is one unit, while major systems such as HVAC, plumbing, and electrical are generally separate units. Equipment parts that work together are usually treated as one unit. Identifying it first shapes the rest of the analysis.
+
+**Q: Can I deduct HVAC repairs in the year I pay for them?**
+A: Often yes, for minor parts and routine service, since the work keeps the system running without replacing a major component. Replacing the entire unit is generally capitalized. A large part such as a compressor is a gray area that depends on its share of the system, so review it before booking.
+
+**Q: What is the difference between Section 179 and bonus depreciation?**
+A: Section 179 is an election to expense qualifying property in the year it is placed in service, subject to dollar limits and a business income limit. Bonus depreciation generally applies automatically unless you elect out and can create a loss. Limits and percentages have changed recently, so review current IRS guidance.
+
+**Q: What if a purchase was classified differently in a prior year?**
+A: A treatment repeated over several years is generally an accounting method matter, typically corrected with Form 3115 rather than by amending each return. A tax professional can review the facts and explain whether a change is appropriate and what the effect may be.
