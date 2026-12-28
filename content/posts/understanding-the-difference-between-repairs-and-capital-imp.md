@@ -1,11 +1,11 @@
 ---
 title: "Repair or Capital Improvement? A Plain-Language Guide to Deducting vs Depreciating Property Costs"
 slug: understanding-the-difference-between-repairs-and-capital-imp
-date: 2026-12-28
+date: 2027-01-01
 content_type: article
 author: "David L. Lattimore"
 excerpt: "A small fix is usually deducted right away, while a major upgrade is usually depreciated. Here is a plain-language framework business owners can use to understand how the IRS tangible property regulations classify spending."
-image: physician-reviewing-practice-expenses-at-desk.jpg
+image: bbl-repair-vs-capital-improvement.png
 image_alt: "Business owner reviewing expense paperwork at a desk"
 tags: ["tax planning", "business owners", "depreciation", "fixed assets"]
 categories: [c-91afb9, c-042deb]
@@ -115,7 +115,7 @@ If any answer is unclear, that is a good invoice to review with your tax profess
 
 Classification questions are easiest to answer before the check is written, and that is easier when questions do not start a billing clock. With our fixed monthly fee, bundled services keep the conversation simple, with no billing surprises. Our secure online platform gives you real-time visibility into your books, so a large invoice can be spotted when it posts. Our team offers year-round tax support and CFO-level guidance at a fraction of the cost, so you can talk through a planned purchase before the work is scheduled.
 
-If you are planning a building project, a major repair, or an equipment purchase, the best time to talk is before you commit. [Schedule a purchase-planning conversation](/contact) with our team and we will walk through how the rules may apply to your plans.
+If you are planning a building project, a major repair, or an equipment purchase, the best time to talk is before you commit. [Schedule a purchase-planning conversation](https://bblcpa.com/contact/) with our team and we will walk through how the rules may apply to your plans.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
