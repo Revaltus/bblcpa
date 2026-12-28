@@ -8,7 +8,7 @@ excerpt: "A small fix is usually deducted right away, while a major upgrade is u
 image: bbl-repair-vs-capital-improvement.png
 image_alt: "Business owner reviewing expense paperwork at a desk"
 tags: ["tax planning", "business owners", "depreciation", "fixed assets"]
-categories: [c-91afb9, c-042deb]
+categories: [c-042deb]
 meta_title: "Repairs vs Capital Improvements: Deduct or Depreciate?"
 meta_description: "Repairs vs capital improvements explained for business owners: the IRS tests, safe harbors, and Section 179 and bonus depreciation options in plain language."
 target_keyword: "repairs vs capital improvements"
